@@ -1,0 +1,40 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "PG Local",
+            "database": "demodb",
+            "username": "postgres",
+            "password": "mags012224",
+            "connectionTimeout": 30
+        },
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "PG Hospi",
+            "database": "hospital",
+            "username": "postgres",
+            "connectionTimeout": 30,
+            "password": "mags012224"
+        },
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "try",
+            "database": "demodb",
+            "username": "postgres",
+            "password": "mags012224",
+            "connectionTimeout": 30
+        }
+    ]
+}
